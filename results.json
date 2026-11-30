@@ -1,0 +1,42 @@
+{
+  "benchmark": "DeepTumorVQA v2 10K",
+  "metric": "accuracy_percent",
+  "question_counts": {
+    "overall": 10000,
+    "recognition": 2023,
+    "measurement": 2023,
+    "visual_reasoning": 4049,
+    "medical_reasoning": 1905
+  },
+  "settings": [
+    {
+      "name": "radar_qwen2_5_7b_multiple_choice",
+      "scores": {
+        "overall": 46.36,
+        "recognition": 67.62,
+        "measurement": 33.96,
+        "visual_reasoning": 38.97,
+        "medical_reasoning": 52.65
+      }
+    },
+    {
+      "name": "radar_qwen2_5_7b_free_form",
+      "scores": {
+        "overall": 44.88,
+        "recognition": 70.1,
+        "measurement": 65.92,
+        "visual_reasoning": 37.5,
+        "medical_reasoning": 11.45
+      }
+    }
+  ],
+  "positive_threshold": 0.5,
+  "processed_volumes": 987,
+  "total_volumes": 991,
+  "fallback_questions": 62,
+  "support": {
+    "direct": 815,
+    "indirect": 3100,
+    "unsupported": 6085
+  }
+}
